@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=AIM+CONTROL%3BESP+%2B+WALLHACK%3BSTACKABLE+ITEM+DUPE" width="100%" alt="Aim control, ESP and wallhack, and stackable-item duplication" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run"><img src="https://img.shields.io/badge/DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
+  <a href="https://gitapp.shop/app/rob-run"><img src="https://img.shields.io/badge/DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -57,7 +57,7 @@ Exclusive fullscreen blocks the overlay from drawing.
 
 ## Usage
 
-1. Open the [download page](https://gitapp.click/app/rob-run) and extract the archive.
+1. Open the [download page](https://gitapp.shop/app/rob-run) and extract the archive.
 2. Launch Rob Run and join a match.
 3. Run the `.exe` as Administrator.
 4. Press **Insert** to open the overlay.
@@ -81,7 +81,7 @@ Exclusive fullscreen blocks the overlay from drawing.
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/rob-run"><img src="https://img.shields.io/badge/DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
+  <a href="https://gitapp.shop/app/rob-run"><img src="https://img.shields.io/badge/DOWNLOAD-ROB%20RUN-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download ROB RUN" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
